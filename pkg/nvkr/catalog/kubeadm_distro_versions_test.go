@@ -172,7 +172,7 @@ printf 'Package: %s\nArchitecture: %s\nVersion: %s\n' "$name" "$arch" "$version"
 // expectedKubeadmDistroVersions is the inventory both producers must build, written out
 // independently of the catalog so that an accidental change to the catalog's versions
 // list cannot validate itself. Change it together with the catalog.
-const expectedKubeadmDistroVersions = "v1.37.2 v1.36.3 v1.35.3"
+const expectedKubeadmDistroVersions = "v1.37.3 v1.36.7 v1.35.11"
 
 // The production and diagnostic kubeadm-distro producers must build the same
 // Kubernetes versions and pass that same set to build-deb.sh as its peers.

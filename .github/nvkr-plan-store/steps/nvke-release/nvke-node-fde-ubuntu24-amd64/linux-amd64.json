@@ -1,20 +1,20 @@
 {
   "appliedOverlays": [
     {
-      "inputCatalogDigest": "sha256:a557434be2dfe55304b854197832929c3cd3295719741f3b18ec9239c588f981",
+      "inputCatalogDigest": "sha256:a4114062a75313e6bf1fbeb3cc0c77694831622ef5c2e999cadfd10eeae4c216",
       "name": "nvke-native-toolchains",
-      "outputCatalogDigest": "sha256:0d4cf5e386862d895e7789fcb8a769a2ba9ff9b887598362900492954e4fb87e",
-      "overlayDigest": "sha256:5a4b0fea612ffed7500bd94fcbf98293a6e7a8ff2cea757fa613ab2359e58b4f"
+      "outputCatalogDigest": "sha256:6d828f3f8c42f084da624b80ad40fbe112108566f28227d8da7f88fd82481f77",
+      "overlayDigest": "sha256:61f736efcb53d25939cf579cad400f842cae4346a6ffd6baa962bf43f951be60"
     },
     {
-      "inputCatalogDigest": "sha256:0d4cf5e386862d895e7789fcb8a769a2ba9ff9b887598362900492954e4fb87e",
+      "inputCatalogDigest": "sha256:6d828f3f8c42f084da624b80ad40fbe112108566f28227d8da7f88fd82481f77",
       "name": "nvke-os-ubuntu24",
-      "outputCatalogDigest": "sha256:80290f9dc0329374b747bde9fa40f7e27c34be92d649bdab41d87541ef1ecc53",
-      "overlayDigest": "sha256:d55080cc59e5af5acaa5d569d405dcfcfe4159748c7534868574b05e3729880a"
+      "outputCatalogDigest": "sha256:0e3e77b6d145484006bb82c445729aad44c95b4e34164b07f38ba4c04cdc88dd",
+      "overlayDigest": "sha256:f2ecf53ddef9305612e2da0ae117b64446e7996c35f6a933bbc6f5cbd59d783b"
     }
   ],
-  "buildDigest": "sha256:3bd50ce67eb7f78c52a9c8896dbe6124bc40244fdee924875a12e96ad03a8315",
-  "catalogDigest": "sha256:80290f9dc0329374b747bde9fa40f7e27c34be92d649bdab41d87541ef1ecc53",
+  "buildDigest": "sha256:c0a034ed8a4ba38d6065b957c208bb7123c9c12bb711d78b9cd0912c6847161a",
+  "catalogDigest": "sha256:0e3e77b6d145484006bb82c445729aad44c95b4e34164b07f38ba4c04cdc88dd",
   "components": [
     "dsx-imds-node-attestor-agent",
     "nvke-agent",
@@ -493,7 +493,7 @@
           "bash",
           "-ec",
           {
-            "file": ".github/nvkr-plan-store/scripts/nvke-kubeadm-distro/build@495fe39a6d14.sh"
+            "file": ".github/nvkr-plan-store/scripts/nvke-kubeadm-distro/build@a8c7427443a4.sh"
           }
         ],
         "component": "nvke-kubeadm-distro",
@@ -1401,7 +1401,7 @@
         "bash",
         "-ec",
         {
-          "file": ".github/nvkr-plan-store/scripts/nvke-kubeadm-distro/build@117488647731.sh"
+          "file": ".github/nvkr-plan-store/scripts/nvke-kubeadm-distro/build@de1266dea232.sh"
         }
       ],
       "builderType": "oci-hermetic",
